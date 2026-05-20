@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions - Horizon Schools</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .step-card { transition: all 0.4s ease; }
+    .step-card:hover { transform: translateY(-10px); }
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('admission.png') center/cover no-repeat;
+    }
+    .logo-img { width: 70px; height: 70px; object-fit: contain; }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="Horizon Schools Logo" class="logo-img">
+        <div>
+          <h1 class="text-2xl font-bold text-gray-800">HORIZON SCHOOLS</h1>
+        </div>
+      </div>
+      <a href="HORIZON SCHOOLS.html" class="flex items-center gap-2 text-gray-700 hover:text-blue-600 font-medium">
+        <i class="fa-solid fa-arrow-left"></i> Back to Home
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-[70vh] flex items-center text-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">Admissions Open 2026/2027</h1>
+      <p class="text-2xl mb-8">Shape Your Child's Future With Excellence</p>
+      <a href="#apply" class="inline-block bg-white text-blue-600 px-10 py-4 rounded-2xl font-semibold text-xl hover:bg-gray-100">
+        Apply Online
+      </a>
+    </div>
+  </section>
+
+  <!-- Download Full PDF Form -->
+  <section class="py-16 bg-blue-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Download Full Admission Package</h2>
+      <p class="text-gray-600 mb-8">Complete 3-Page Printable PDF Form (Student Info + Medical + Rules)</p>
+      
+      <a href="Horizon Schools - Full Admission Form.pdf" target="_blank"
+         class="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-10 py-5 rounded-3xl text-xl font-semibold shadow-lg transition">
+        <i class="fa-solid fa-download"></i>
+        Download Full Admission Form (PDF)
+      </a>
+      
+      <p class="text-sm text-gray-500 mt-6">
+        Opens as printable PDF • 3 pages with logo on every page
+      </p>
+    </div>
+  </section>
+
+  <!-- Online Application Form -->
+  <section id="apply" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Apply Online</h2>
+      
+      <form action="https://api.web3forms.com/submit" method="POST" class="space-y-8">
+        <input type="hidden" name="access_key" value="62055cec-886e-4bd7-87b5-acd9579d6c6f">
+        <input type="hidden" name="subject" value="New Online Admission Application">
+        <input type="hidden" name="_next" value="thankyou.html">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <input type="text" name="student_name" placeholder="Student's Full Name" required class="w-full p-5 rounded-2xl bg-gray-800 border border-gray-700">
+          <input type="text" name="date_of_birth" placeholder="Date of Birth (DD/MM/YYYY)" required class="w-full p-5 rounded-2xl bg-gray-800 border border-gray-700">
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <input type="text" name="applying_for" placeholder="Applying for Grade / Form" required class="w-full p-5 rounded-2xl bg-gray-800 border border-gray-700">
+          <input type="email" name="parent_email" placeholder="Parent/Guardian Email" required class="w-full p-5 rounded-2xl bg-gray-800 border border-gray-700">
+        </div>
+
+        <input type="tel" name="parent_phone" placeholder="Parent/Guardian Phone Number" required class="w-full p-5 rounded-2xl bg-gray-800 border border-gray-700">
+
+        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 py-6 text-xl font-semibold rounded-3xl transition">
+          Submit Online Application
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Important Information -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Important Information</h2>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="bg-white p-10 rounded-3xl shadow">
+          <h3 class="text-2xl font-semibold mb-6">Key Dates 2026/2027</h3>
+          <ul class="space-y-4 text-lg">
+            <li><strong>Application Deadline:</strong> 30th June 2026</li>
+            <li><strong>Entrance Tests:</strong> Starting 5th July 2026</li>
+            <li><strong>School Opens:</strong> 10th August 2026</li>
+          </ul>
+        </div>
+        <div class="bg-white p-10 rounded-3xl shadow">
+          <h3 class="text-2xl font-semibold mb-6">Annual School Fees</h3>
+          <div class="space-y-4">
+            <p><strong>Primary:</strong> TSh 2,800,000 – 3,500,000</p>
+            <p><strong>Secondary:</strong> TSh 4,200,000 – 5,800,000</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="text-2xl font-bold mb-2">HORIZON SCHOOLS</p>
+      <p>Arusha, Tanzania</p>
+      <p class="mt-8">© 2026 Horizon Schools. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon Schools - Full Admission Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media print {
+      body { 
+        margin: 0; 
+        padding: 0; 
+        background: white; 
+      }
+      .no-print { display: none; }
+      .form-page {
+        max-width: 210mm;
+        margin: 0 auto;
+        padding: 15mm 18mm;
+        border: none;
+        background: white;
+        min-height: 297mm;
+        box-shadow: none;
+        page-break-after: always;
+      }
+      .form-page:last-child {
+        page-break-after: avoid;
+      }
+    }
+
+    .form-page {
+      max-width: 210mm;
+      margin: 15px auto;
+      padding: 20mm 22mm;
+      border: 1px solid #ddd;
+      background: white;
+      min-height: 297mm;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 { font-size: 28px !important; }
+    h2 { font-size: 22px !important; }
+    h3 { font-size: 18px !important; }
+    
+    p, div, strong {
+      font-size: 15.5px !important;
+      line-height: 1.45 !important;
+    }
+
+    input, textarea {
+      font-size: 15px !important;
+    }
+
+    .compact { font-size: 14.5px !important; }
+  </style>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <div class="max-w-4xl mx-auto py-8">
+
+    <!-- Print Button -->
+    <div class="text-center mb-8 no-print">
+      <button onclick="window.print()" 
+              class="bg-blue-600 text-white px-10 py-4 rounded-2xl text-lg font-semibold shadow-lg hover:bg-blue-700 transition">
+        🖨️ Download / Print Full PDF (3 Pages)
+      </button>
+    </div>
+
+    <!-- ==================== PAGE 1 ==================== -->
+    <div class="form-page">
+      <div class="flex justify-center mb-6">
+        <img src="logo.png" alt="Horizon Schools Logo" class="w-28 h-28 object-contain">
+      </div>
+      <h1 class="text-center font-bold text-blue-900">HORIZON SCHOOLS</h1>
+      <p class="text-center text-lg mt-1">OFFICIAL ADMISSION APPLICATION FORM 2026/2027</p>
+      <hr class="my-8 border-gray-400">
+
+      <h2 class="text-2xl font-bold mb-5">1. Student Information</h2>
+      <div class="grid grid-cols-2 gap-y-5 text-base">
+        <div><strong>Full Name:</strong> ________________________________</div>
+        <div><strong>Date of Birth:</strong> ___________________________</div>
+        <div><strong>Gender:</strong> _______________</div>
+        <div><strong>Applying for Grade/Form:</strong> ________________</div>
+        <div><strong>Previous School:</strong> _________________________</div>
+        <div><strong>Nationality:</strong> ____________________________</div>
+        <div><strong>Religion:</strong> ____________________________</div>
+        <div><strong>Home Address:</strong> ___________________________</div>
+        <div class="col-span-2"><strong>Parent/Guardian Full Name:</strong> ________________________________</div>
+        <div><strong>Parent Phone:</strong> ___________________________</div>
+        <div><strong>Parent Email:</strong> ____________________________</div>
+      </div>
+
+      <div class="mt-12">
+        <h2 class="text-2xl font-bold mb-5">2. Parent/Guardian Oath</h2>
+        <p class="text-base leading-relaxed border-l-4 border-blue-700 pl-6 italic bg-blue-50 p-6 rounded-2xl">
+          I, ___________________________________________ (Parent/Guardian Full Name), 
+          hereby give my full consent for my child to study at Horizon Schools. I promise to support the school’s rules, 
+          pay all fees on time, attend meetings, and cooperate fully with the school administration.
+        </p>
+        <div class="mt-10 flex justify-between items-end text-base">
+          <div>Signature: _______________________________</div>
+          <div>Date: ________________</div>
+        </div>
+      </div>
+
+      <div class="text-center text-sm mt-auto pt-12 text-gray-500">Page 1 of 3</div>
+    </div>
+
+    <!-- ==================== PAGE 2 ==================== -->
+    <div class="form-page">
+      <div class="flex justify-center mb-6">
+        <img src="logo.png" alt="Horizon Schools Logo" class="w-28 h-28 object-contain">
+      </div>
+      <h1 class="text-3xl font-bold text-center">MEDICAL EXAMINATION REPORT</h1>
+
+      <div class="mt-8">
+        <p class="font-semibold mb-4">Student Name: ________________________________</p>
+        <div class="grid grid-cols-2 gap-6 text-base">
+          <p><strong>Height:</strong> ________ cm &nbsp;&nbsp; <strong>Weight:</strong> ________ kg</p>
+          <p><strong>Blood Group:</strong> ________</p>
+        </div>
+      </div>
+
+      <div class="mt-10 space-y-7 text-base">
+        <p><strong>Allergies / Medical Conditions:</strong><br>
+           ________________________________________________________________________________</p>
+        <p><strong>Chronic Illnesses:</strong><br>
+           ________________________________________________________________________________</p>
+        <p><strong>Immunization Status (Vaccines):</strong><br>
+           ________________________________________________________________________________</p>
+        <p><strong>Any Special Medical Needs / Disability:</strong><br>
+           ________________________________________________________________________________</p>
+        <p><strong>Doctor’s Remarks:</strong><br>
+           ________________________________________________________________________________</p>
+      </div>
+
+      <div class="mt-16 text-base">
+        <p class="font-semibold">Doctor’s Name: _______________________________</p>
+        <p class="mt-6">Signature & Official Stamp: ___________________________ &nbsp;&nbsp; Date: ___________</p>
+      </div>
+
+      <div class="text-center text-sm mt-auto pt-12 text-gray-500">Page 2 of 3</div>
+    </div>
+
+    <!-- ==================== PAGE 3 ==================== -->
+    <div class="form-page">
+      <div class="flex justify-center mb-6">
+        <img src="logo.png" alt="Horizon Schools Logo" class="w-28 h-28 object-contain">
+      </div>
+      <h1 class="text-3xl font-bold text-center">SCHOOL RULES & DECLARATION</h1>
+
+      <h2 class="text-xl font-bold mt-8 mb-4">Important School Rules</h2>
+      <div class="text-[14.2px] leading-relaxed space-y-2.5 compact">
+        <p>1. Students must wear full school uniform daily and maintain proper grooming.</p>
+        <p>2. Minimum 85% attendance is compulsory.</p>
+        <p>3. Respect for teachers, staff and fellow students is mandatory.</p>
+        <p>4. Mobile phones and electronic gadgets are strictly prohibited during school hours.</p>
+        <p>5. Bullying, fighting, or use of abusive language will lead to suspension.</p>
+        <p>6. Cheating in examinations is a serious offence.</p>
+        <p>7. Vandalism or destruction of school property will lead to expulsion.</p>
+        <p>8. Possession or use of drugs, alcohol or cigarettes is strictly forbidden.</p>
+        <p>9. Late coming without valid reason is not allowed.</p>
+        <p>10. Students must complete all homework and assignments on time.</p>
+        <p>11. Unauthorized absence for more than 3 days requires a medical certificate.</p>
+        <p>12. Any form of discrimination based on tribe, religion or gender is prohibited.</p>
+        <p>13. Stealing or dishonesty will lead to immediate suspension.</p>
+        <p>14. Repeated violation of school rules may result in expulsion.</p>
+        <p>15. Parents must attend all scheduled Parent-Teacher Meetings.</p>
+      </div>
+
+      <div class="mt-10 bg-red-50 border border-red-300 p-5 rounded-2xl text-sm">
+        <p class="font-bold text-red-700 mb-2">Offences Leading to Suspension / Expulsion:</p>
+        <p>• Fighting • Bullying • Drug use • Vandalism • Cheating • Theft • Repeated disobedience</p>
+      </div>
+
+      <div class="mt-12 space-y-10 text-base">
+        <div>
+          <p class="font-semibold">Student Declaration:</p>
+          <p class="italic mt-2 text-sm">I have read, understood and agree to abide by all the school rules above.</p>
+          <p class="mt-8">Signature: _______________________________ &nbsp;&nbsp; Date: ________</p>
+        </div>
+
+        <div>
+          <p class="font-semibold">Parent Declaration:</p>
+          <p class="italic mt-2 text-sm">I have read the rules and accept full responsibility for my child’s conduct and discipline.</p>
+          <p class="mt-8">Signature: _______________________________ &nbsp;&nbsp; Date: ________</p>
+        </div>
+      </div>
+
+      <div class="text-center text-sm mt-auto pt-10 text-gray-500">
+        Horizon Schools • Arusha, Tanzania &nbsp;&nbsp; | &nbsp;&nbsp; Page 3 of 3
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

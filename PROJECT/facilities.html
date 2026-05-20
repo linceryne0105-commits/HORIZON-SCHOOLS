@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facilities - Horizon Schools</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .facility-card {
+      transition: all 0.4s ease;
+    }
+    .facility-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    }
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                  url('building.jpg') center/cover no-repeat;
+    }
+    .logo-img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- Simple Navbar with Logo -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <!-- Official Logo -->
+        <img src="logo.png" alt="Horizon Schools Logo" class="logo-img">
+        
+        <div>
+          <h1 class="text-2xl font-bold text-gray-800">HORIZON SCHOOLS</h1>
+        </div>
+      </div>
+      <a href="HORIZON SCHOOLS.html" 
+         class="flex items-center gap-2 text-gray-700 hover:text-blue-600 font-medium">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back to Home
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-[70vh] flex items-center text-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">World-Class Facilities</h1>
+      <p class="text-2xl max-w-2xl mx-auto">Modern infrastructure designed to inspire learning and excellence</p>
+    </div>
+  </section>
+
+  <!-- Facilities Grid -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Our Outstanding Facilities</h2>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="facility-card bg-white rounded-3xl overflow-hidden shadow-lg">
+          <img src="class.jpg" class="w-full h-64 object-cover" alt="Classrooms">
+          <div class="p-8">
+            <div class="flex items-center gap-3 mb-4">
+              <i class="fa-solid fa-chalkboard text-3xl text-blue-600"></i>
+              <h3 class="text-2xl font-semibold">Smart Classrooms</h3>
+            </div>
+            <p class="text-gray-600">Spacious, air-conditioned classrooms with smart boards and ergonomic furniture.</p>
+          </div>
+        </div>
+
+        <div class="facility-card bg-white rounded-3xl overflow-hidden shadow-lg">
+          <img src="laboratory.jpg" class="w-full h-64 object-cover" alt="Science Lab">
+          <div class="p-8">
+            <div class="flex items-center gap-3 mb-4">
+              <i class="fa-solid fa-flask text-3xl text-purple-600"></i>
+              <h3 class="text-2xl font-semibold">Science Laboratories</h3>
+            </div>
+            <p class="text-gray-600">Fully equipped Physics, Chemistry, and Biology labs.</p>
+          </div>
+        </div>
+
+        <div class="facility-card bg-white rounded-3xl overflow-hidden shadow-lg">
+          <img src="ict.jpg" class="w-full h-64 object-cover" alt="Computer Lab">
+          <div class="p-8">
+            <div class="flex items-center gap-3 mb-4">
+              <i class="fa-solid fa-laptop text-3xl text-green-600"></i>
+              <h3 class="text-2xl font-semibold">ICT & Computer Lab</h3>
+            </div>
+            <p class="text-gray-600">Modern computers with high-speed internet.</p>
+          </div>
+        </div>
+
+        <div class="facility-card bg-white rounded-3xl overflow-hidden shadow-lg">
+          <img src="library.jpg" class="w-full h-64 object-cover" alt="Library">
+          <div class="p-8">
+            <div class="flex items-center gap-3 mb-4">
+              <i class="fa-solid fa-book-open text-3xl text-amber-600"></i>
+              <h3 class="text-2xl font-semibold">Resource Library</h3>
+            </div>
+            <p class="text-gray-600">Thousands of books and quiet study areas.</p>
+          </div>
+        </div>
+
+        <div class="facility-card bg-white rounded-3xl overflow-hidden shadow-lg">
+          <img src="sports.jpg" class="w-full h-64 object-cover" alt="Sports">
+          <div class="p-8">
+            <div class="flex items-center gap-3 mb-4">
+              <i class="fa-solid fa-football text-3xl text-red-600"></i>
+              <h3 class="text-2xl font-semibold">Sports Complex</h3>
+            </div>
+            <p class="text-gray-600">Football field, basketball, volleyball and athletics.</p>
+          </div>
+        </div>
+
+        <div class="facility-card bg-white rounded-3xl overflow-hidden shadow-lg">
+          <img src="cafeteria.jpg" class="w-full h-64 object-cover" alt="Cafeteria">
+          <div class="p-8">
+            <div class="flex items-center gap-3 mb-4">
+              <i class="fa-solid fa-utensils text-3xl text-orange-600"></i>
+              <h3 class="text-2xl font-semibold">School Cafeteria</h3>
+            </div>
+            <p class="text-gray-600">Nutritious meals served daily in a spacious dining hall.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Facilities -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">More Facilities</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="space-y-3">
+          <i class="fa-solid fa-bus text-5xl text-blue-600"></i>
+          <h4 class="font-semibold">School Transport</h4>
+        </div>
+        <div class="space-y-3">
+          <i class="fa-solid fa-clinic-medical text-5xl text-blue-600"></i>
+          <h4 class="font-semibold">School Clinic</h4>
+        </div>
+        <div class="space-y-3">
+          <i class="fa-solid fa-hands-holding-child text-5xl text-blue-600"></i>
+          <h4 class="font-semibold">Play Areas</h4>
+        </div>
+        <div class="space-y-3">
+          <i class="fa-solid fa-microphone text-5xl text-blue-600"></i>
+          <h4 class="font-semibold">Auditorium</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="text-2xl font-bold mb-2">HORIZON SCHOOLS</p>
+      <p>Dar es Salaam, Tanzania</p>
+      <p class="mt-6">© 2026 Horizon Schools. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
